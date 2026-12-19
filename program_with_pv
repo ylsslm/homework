@@ -1,0 +1,9 @@
+import pyvista as pv
+
+cube = pv.Cube(center=(0, 0, 0), x_length=2, y_length=2, z_length=2)
+
+plotter = pv.Plotter(window_size=(800, 600))
+plotter.set_background('white')
+plotter.add_mesh(cube, color='steelblue', show_edges=True)
+plotter.add_axes()
+plotter.show()
